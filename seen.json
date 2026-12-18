@@ -317,6 +317,7 @@
 "https://www.techmeme.com/261211/p9#a261211p9"
 ],
 "https://feeds.arstechnica.com/arstechnica/index": [
+"https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
 "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
 "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
 "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -635,8 +636,7 @@
 "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/",
 "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business/",
 "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-"https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/",
-"https://arstechnica.com/health/2026/11/millions-in-us-use-unapproved-glp-1s-and-use-them-in-unapproved-ways/"
+"https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/"
 ],
 "https://www.theverge.com/rss/index.xml": [
 "https://www.theverge.com/?p=1059712",
@@ -1047,6 +1047,7 @@
 "6af1762f5613664a71d65ac0"
 ],
 "https://hnrss.org/frontpage?points=300": [
+"https://news.ycombinator.com/item?id=50955223",
 "https://news.ycombinator.com/item?id=50955002",
 "https://news.ycombinator.com/item?id=50953587",
 "https://news.ycombinator.com/item?id=50953345",
@@ -6521,30 +6522,30 @@
 "6a72f95dd1f60900010e34a7"
 ],
 "https://www.producthunt.com/feed": [
-"tag:www.producthunt.com,2005:Post/1368533",
-"tag:www.producthunt.com,2005:Post/1341255",
-"tag:www.producthunt.com,2005:Post/1368080",
-"tag:www.producthunt.com,2005:Post/1357979",
-"tag:www.producthunt.com,2005:Post/1367536",
-"tag:www.producthunt.com,2005:Post/1342425",
-"tag:www.producthunt.com,2005:Post/1341308",
-"tag:www.producthunt.com,2005:Post/1366854",
 "tag:www.producthunt.com,2005:Post/1355112",
+"tag:www.producthunt.com,2005:Post/1368729",
+"tag:www.producthunt.com,2005:Post/1368776",
+"tag:www.producthunt.com,2005:Post/1368533",
+"tag:www.producthunt.com,2005:Post/1366854",
+"tag:www.producthunt.com,2005:Post/1367360",
+"tag:www.producthunt.com,2005:Post/1368016",
+"tag:www.producthunt.com,2005:Post/1357979",
+"tag:www.producthunt.com,2005:Post/1364475",
+"tag:www.producthunt.com,2005:Post/1368685",
+"tag:www.producthunt.com,2005:Post/1367536",
 "tag:www.producthunt.com,2005:Post/1368592",
 "tag:www.producthunt.com,2005:Post/1367462",
-"tag:www.producthunt.com,2005:Post/1368016",
+"tag:www.producthunt.com,2005:Post/1341255",
+"tag:www.producthunt.com,2005:Post/1341308",
+"tag:www.producthunt.com,2005:Post/1368029",
+"tag:www.producthunt.com,2005:Post/1368080",
+"tag:www.producthunt.com,2005:Post/1342425",
 "tag:www.producthunt.com,2005:Post/1367946",
 "tag:www.producthunt.com,2005:Post/1365260",
-"tag:www.producthunt.com,2005:Post/1368685",
 "tag:www.producthunt.com,2005:Post/1368384",
 "tag:www.producthunt.com,2005:Post/1367604",
 "tag:www.producthunt.com,2005:Post/1368318",
-"tag:www.producthunt.com,2005:Post/1368729",
-"tag:www.producthunt.com,2005:Post/1368029",
-"tag:www.producthunt.com,2005:Post/1367360",
-"tag:www.producthunt.com,2005:Post/1364475",
 "tag:www.producthunt.com,2005:Post/1365343",
-"tag:www.producthunt.com,2005:Post/1366183",
 "tag:www.producthunt.com,2005:Post/1364268",
 "tag:www.producthunt.com,2005:Post/1365412",
 "tag:www.producthunt.com,2005:Post/1362167",
@@ -6556,7 +6557,7 @@
 "tag:www.producthunt.com,2005:Post/1368474",
 "tag:www.producthunt.com,2005:Post/1344974",
 "tag:www.producthunt.com,2005:Post/1363215",
-"tag:www.producthunt.com,2005:Post/1368776",
+"tag:www.producthunt.com,2005:Post/1366183",
 "tag:www.producthunt.com,2005:Post/1368152",
 "tag:www.producthunt.com,2005:Post/1355591",
 "tag:www.producthunt.com,2005:Post/1330332",
@@ -10027,6 +10028,8 @@
 ],
 "https://simonwillison.net/atom/everything/": [
 "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+"https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+"https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
 "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
 "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
 "https://simonwillison.net/2026/Dec/18/hang-xu/",
@@ -10174,6 +10177,7 @@
 "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/"
 ],
 "https://bsky.app/profile/simonwillison.net/rss": [
+"at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27",
 "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4xyp5wg322c",
 "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m",
 "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vgfdnmbc2r",
