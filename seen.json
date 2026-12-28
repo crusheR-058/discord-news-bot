@@ -1058,16 +1058,17 @@
 "6af1762f5613664a71d65ac0"
 ],
 "https://hnrss.org/frontpage?points=300": [
+"https://news.ycombinator.com/item?id=51084326",
 "https://news.ycombinator.com/item?id=51083345",
 "https://news.ycombinator.com/item?id=51081074",
 "https://news.ycombinator.com/item?id=51080837",
 "https://news.ycombinator.com/item?id=51080048",
-"https://news.ycombinator.com/item?id=51079241",
 "https://news.ycombinator.com/item?id=51075712",
 "https://news.ycombinator.com/item?id=51074546",
 "https://news.ycombinator.com/item?id=51073734",
 "https://news.ycombinator.com/item?id=51073598",
 "https://news.ycombinator.com/item?id=51072633",
+"https://news.ycombinator.com/item?id=51079241",
 "https://news.ycombinator.com/item?id=51072336",
 "https://news.ycombinator.com/item?id=51076855",
 "https://news.ycombinator.com/item?id=51072509",
@@ -1366,8 +1367,7 @@
 "https://news.ycombinator.com/item?id=50810899",
 "https://news.ycombinator.com/item?id=50809071",
 "https://news.ycombinator.com/item?id=50808749",
-"https://news.ycombinator.com/item?id=50806994",
-"https://news.ycombinator.com/item?id=50810573"
+"https://news.ycombinator.com/item?id=50806994"
 ],
 "https://openai.com/news/rss.xml": [
 "https://openai.com/index/animating-worlds",
@@ -4956,8 +4956,8 @@
 "tencent/hunyuan-a13b-instruct"
 ],
 "https://news.google.com/rss/search?q=%22new+AI+model%22+OR+%22launches+model%22+OR+%22open-weight+model%22+when:1d&hl=en-US&gl=US&ceid=US:en": [
-"CBMiV0FVX3lxTE1qYlRtZ2ZHdllxRkNHTnVmM2FfMjczLTZ3dE1vb2E1OE5ZYkR0ZTREVGZzX25pRWZZRzEtdkF6bHJNcVAtT2plNjlKZmlhZHR0V09fM29sRQ",
 "CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX0xHaUJTSGdFaGZTWFIzNEVUcThDN3lCeV82X3MwTExWM1ZCbGJRc0Rpd1NqMS1LOFFZRUktMFlwZ3E5U2J4TGJ4RFRNZktGMF9tb3ZWWlF3VlNKQnU2eV9PY3RDMmhBck1fZE5GR2pjXzF5aw",
+"CBMiV0FVX3lxTE1qYlRtZ2ZHdllxRkNHTnVmM2FfMjczLTZ3dE1vb2E1OE5ZYkR0ZTREVGZzX25pRWZZRzEtdkF6bHJNcVAtT2plNjlKZmlhZHR0V09fM29sRQ",
 "CBMiVkFVX3lxTE9rcHBOOWVwSy1TdWhrMlpjaHlBaXRvQnhYS25maC1PcjFOUVdMYzNxcFRXdloteU1iMEYxZlNtVWhIMFJGQ0tuWGE3MUw1VmhCVDM2aE1n",
 "CBMiWEFVX3lxTE1QclozcEt4aE5hSm13a1g4MXp1eXpOMGQxbkNhZnhZVkwyZzllbHBCaWhUMU95RDBqNVh6R0hmU0ptTGVEb0V5MXV4MVFEV1czeWZWRUpCY08",
 "CBMiswFBVV95cUxNb1p4ZFpjaGJvY0tub3plOFNVdkNsX0tOd0NrTkFGWDhyck0xR0g0dVRJTDhTWm5Ua3Q0Y1d1NldXLVc5NzdjVUo2LVN5VTM5LThlN3lLbzFoeF9LNGZIcm1DTjFEVXpmbnU1UVRLMWRJekQ4NEx5UzVpamtsNkx4TDNNVkxIMk1obFE3ZVJ1LWgxa2tGc0NHNVI4dktPeFF4cTBPd19yUHVhSjVhZHo2blh5Yw",
@@ -6589,20 +6589,20 @@
 ],
 "https://www.producthunt.com/feed": [
 "tag:www.producthunt.com,2005:Post/1386100",
-"tag:www.producthunt.com,2005:Post/1376384",
+"tag:www.producthunt.com,2005:Post/1386334",
 "tag:www.producthunt.com,2005:Post/1375497",
-"tag:www.producthunt.com,2005:Post/1259002",
-"tag:www.producthunt.com,2005:Post/1369796",
 "tag:www.producthunt.com,2005:Post/1367567",
 "tag:www.producthunt.com,2005:Post/1386818",
+"tag:www.producthunt.com,2005:Post/1369796",
+"tag:www.producthunt.com,2005:Post/1259002",
+"tag:www.producthunt.com,2005:Post/1376384",
+"tag:www.producthunt.com,2005:Post/1369654",
 "tag:www.producthunt.com,2005:Post/1386770",
 "tag:www.producthunt.com,2005:Post/1385486",
 "tag:www.producthunt.com,2005:Post/1386062",
-"tag:www.producthunt.com,2005:Post/1369654",
-"tag:www.producthunt.com,2005:Post/1386334",
-"tag:www.producthunt.com,2005:Post/1384790",
 "tag:www.producthunt.com,2005:Post/1383495",
 "tag:www.producthunt.com,2005:Post/1384116",
+"tag:www.producthunt.com,2005:Post/1384790",
 "tag:www.producthunt.com,2005:Post/1383478",
 "tag:www.producthunt.com,2005:Post/1383496",
 "tag:www.producthunt.com,2005:Post/1363354",
@@ -6614,8 +6614,8 @@
 "tag:www.producthunt.com,2005:Post/1343153",
 "tag:www.producthunt.com,2005:Post/1379261",
 "tag:www.producthunt.com,2005:Post/1293188",
-"tag:www.producthunt.com,2005:Post/1382296",
 "tag:www.producthunt.com,2005:Post/1379473",
+"tag:www.producthunt.com,2005:Post/1382296",
 "tag:www.producthunt.com,2005:Post/1377989",
 "tag:www.producthunt.com,2005:Post/1382806",
 "tag:www.producthunt.com,2005:Post/1363725",
@@ -7713,6 +7713,7 @@
 "https://www.postgresql.org/about/news/pgbadger-v133-has-been-released-3435/"
 ],
 "https://feed.infoq.com/": [
+"https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
 "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -11877,8 +11878,8 @@
 "CBMiWkFVX3lxTE1CT1RmdVVpSVBQZl9HbjVuVHhGOTFIdW1SREdhVkFYbjVrTFdPZHB3NWl5a044OWowMHlOcHdORXRTS1NUME0zem55WUZTMTJhX0poc1BMbmc4dw"
 ],
 "https://news.google.com/rss/search?q=LMArena+OR+%22Artificial+Analysis%22+OR+%22LLM+leaderboard%22+when:7d&hl=en-US&gl=US&ceid=US:en": [
-"CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n",
 "CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL",
+"CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n",
 "CBMitgFBVV95cUxNamNFenJWcE42YlZwZzM2SGp4MTJzVWdNYXBNWGtDYXhGaWVxSUJQcnRaTmtZRTMtZ2VVTllPSTNEYTNsemxoOEdlMFo3b1dabEtKSFU3Ti16VFFiRkR0bDBxbjZTaDlFVDdWcHp1aUI5NkVYTzlfYUlnUTYyVWFXeC1nNEdZSk9vQlZKcy1hd1ZTeGRtMzhPb3dHdXp2a2RySUhobDlIVG1pQU9OWWxQQUJoWmNIUQ",
 "CBMie0FVX3lxTE5NUExGZ0JoSzNPUlVpV0tkU1R5MkZKSTREUVUwRUt2MU1DaVdrZWlnb24tb2RqTHFndG9GYXpPSXlqOG1WVU56d1BOMVAwUHI4UHdkQXRBSFVrMTFha185WWRvX09URzVxV2FHdl81TDlUMU9uaUFqdTVtZw",
 "CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA",
