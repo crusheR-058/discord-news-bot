@@ -1,5 +1,6 @@
 {
 "https://techmeme.com/feed.xml": [
+"https://www.techmeme.com/261229/p23#a261229p23",
 "https://www.techmeme.com/261229/p22#a261229p22",
 "https://www.techmeme.com/261229/p21#a261229p21",
 "https://www.techmeme.com/261229/p20#a261229p20",
@@ -313,8 +314,7 @@
 "https://www.techmeme.com/261219/p2#a261219p2",
 "https://www.techmeme.com/261219/p1#a261219p1",
 "https://www.techmeme.com/261218/p48#a261218p48",
-"https://www.techmeme.com/261218/p47#a261218p47",
-"https://www.techmeme.com/261218/p46#a261218p46"
+"https://www.techmeme.com/261218/p47#a261218p47"
 ],
 "https://feeds.arstechnica.com/arstechnica/index": [
 "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -6603,20 +6603,20 @@
 "6a72f95dd1f60900010e34a7"
 ],
 "https://www.producthunt.com/feed": [
-"tag:www.producthunt.com,2005:Post/1388229",
+"tag:www.producthunt.com,2005:Post/1388722",
+"tag:www.producthunt.com,2005:Post/1387407",
 "tag:www.producthunt.com,2005:Post/1320389",
 "tag:www.producthunt.com,2005:Post/1387637",
 "tag:www.producthunt.com,2005:Post/1356710",
+"tag:www.producthunt.com,2005:Post/1388229",
 "tag:www.producthunt.com,2005:Post/1387672",
-"tag:www.producthunt.com,2005:Post/1368437",
-"tag:www.producthunt.com,2005:Post/1387407",
 "tag:www.producthunt.com,2005:Post/1389022",
 "tag:www.producthunt.com,2005:Post/1382693",
-"tag:www.producthunt.com,2005:Post/1388722",
 "tag:www.producthunt.com,2005:Post/1389026",
 "tag:www.producthunt.com,2005:Post/1388941",
 "tag:www.producthunt.com,2005:Post/1376626",
 "tag:www.producthunt.com,2005:Post/1388163",
+"tag:www.producthunt.com,2005:Post/1368437",
 "tag:www.producthunt.com,2005:Post/1387094",
 "tag:www.producthunt.com,2005:Post/1388155",
 "tag:www.producthunt.com,2005:Post/1385550",
@@ -6636,10 +6636,10 @@
 "tag:www.producthunt.com,2005:Post/1369654",
 "tag:www.producthunt.com,2005:Post/1386770",
 "tag:www.producthunt.com,2005:Post/1376384",
+"tag:www.producthunt.com,2005:Post/1369796",
 "tag:www.producthunt.com,2005:Post/1386818",
 "tag:www.producthunt.com,2005:Post/1375497",
 "tag:www.producthunt.com,2005:Post/1385486",
-"tag:www.producthunt.com,2005:Post/1369796",
 "tag:www.producthunt.com,2005:Post/1386334",
 "tag:www.producthunt.com,2005:Post/1384116",
 "tag:www.producthunt.com,2005:Post/1383495",
@@ -10581,6 +10581,7 @@
 "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mwvldzjzqk2z"
 ],
 "https://bsky.app/profile/emollick.bsky.social/rss": [
+"at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n5ttnvfiw22y",
 "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n5szj2ztyk2y",
 "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n5qgtrz6dk2u",
 "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n5ovqbzwnc2m",
@@ -11618,8 +11619,8 @@
 "CBMibEFVX3lxTE43RDV4MldVOXZ3QzBIMmFsMjdHRVBjejdpYU1zWExuSUh2RS1UcnYyWEktaVJGdHA4cGlqNHJIeU9qaTdvVi1vOElfNkZZV3NQRmJQNFVCaTE4emJVUVhsRlhwT0c0SXlQczJqUA",
 "CBMiZEFVX3lxTFBTaDAwTWhWMERKWDBkeXlYc3FEYU96ODlKamtGOVpVbkJMalNGbVNheEVTYzZzZ0FmNV9iQjVJYzYxMmJnVGY4eXp5UWdHMVBfS2l2LVRxTmd1eDh5dUEyVlpDcGs",
 "CBMib0FVX3lxTE5zNzQ3VGg2Q0xjcVYzd2FBbkVQQlhiNVYzN29paEk2VkdtV1ZlUWY2ejNZVmhjUm1ERnE5QzE0VHV1VF8xSjZ1dzZPVHhobElCWWpSYUpWZVJZam5nRm1Vd1ZjNldoNVBBd1pXLVFsVQ",
-"CBMia0FVX3lxTE1lSjJnMXdCalVkNGJSUndWZlh6akVqQ0haNzVER0FpYzBhLWR2V1ROZ1F1MjlxbDlaQ2VWQVpVZGJhX3RmVnFUOHBmRHpqR3dBRXoyYUR1M3ZmbXJ3ZWJ5WW5jdDdpTzA4bzFv",
 "CBMiW0FVX3lxTE9ENW9Bb1RRSFM4SGhZMzJSVUdvRzM5Zk03aTVzQWNndTNnVm96YzlveU5MdnVwM1pPTDZIT1VIS3BMV3dYTnFRZWtHQmlTamtGWVVRSjJmMjczejQ",
+"CBMia0FVX3lxTE1lSjJnMXdCalVkNGJSUndWZlh6akVqQ0haNzVER0FpYzBhLWR2V1ROZ1F1MjlxbDlaQ2VWQVpVZGJhX3RmVnFUOHBmRHpqR3dBRXoyYUR1M3ZmbXJ3ZWJ5WW5jdDdpTzA4bzFv",
 "CBMiYEFVX3lxTFA1MUFsWThIVnJZbjRhemRobTRLSlNPckF0ZldqaER0NF9oMllqV3hFcXV4V3NkZ3lKRUtCN1B1UC1zREhjTENJZmRaQ2tacUFZLUlRcXFGVU5jdDFxemNwaw",
 "CBMia0FVX3lxTE9vMG00X0UxeGVqU1dlMURaX1hpRC1VSEJoY1FrRk9JQ3dsc05talloY0NxZm9tYm1jSUtkNnZOT1lGb0NpX1l4SGdoYVRsQW02b2RqN3BXdU45bmN2MnJDT0VEb2t1U3hOdndN",
 "CBMiakFVX3lxTFBvV2RaX0V0RndqR3ViQlN1T3lnTTkwNU1XWnprSDdrTEdIZmM2blNrSmNxUG5nOWQwM3R0b3J2ZVY3QnczeEhodTB1VDg2SjE0MXR6UHNtanQ3QjByRFFRV0RGTGc1bTNCUGc",
